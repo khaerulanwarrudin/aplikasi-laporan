@@ -1,4 +1,6 @@
-streamlit
-pyotp
+flask
+pandas
+openpyxl
 qrcode
 pillow
+pyotp
